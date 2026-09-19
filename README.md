@@ -16,3 +16,7 @@ Start by running `npm install` inside the project folder
 
 https://fs-pokedex-amber-night-1886.fly.dev/
 
+## Own application pipeline
+
+[grind-tracker-for-leetcode](https://github.com/konstantinosioan/grind-tracker-for-leetcode) — the CI/CD pipeline built for exercises 11.21 and 11.22.
+
